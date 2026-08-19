@@ -1,104 +1,100 @@
 # Satyendra Kumar
 
-### Founder · Builder · AI/ML · Sports Intelligence
+### Founder · Builder · Cricketer · Data Scientist
 
-I build AI, data and software systems that turn real-world problems into measurable decisions.
+I build at the intersection of **sports, artificial intelligence, and data-driven decision systems**.
 
-Currently building **ScoutEdge** — Sports Intelligence Infrastructure designed to make athlete discovery, evaluation, development and recruitment more objective, explainable and scalable.
-
----
-
-## What I Work On
-
-- Artificial Intelligence & Machine Learning
-- Computer Vision
-- Data Science & Predictive Analytics
-- Decision Intelligence
-- AI Agents & Intelligent Systems
-- Product Engineering
-- Sports Technology
+I'm the Founder & CEO of **ScoutEdge**, where I'm working on Sports Intelligence Infrastructure to make athlete discovery, evaluation, development, and recruitment more objective, explainable, and scalable.
 
 ---
 
-## Building
+## What I'm Building
 
-### ScoutEdge
+### ScoutEdge — **Sports Intelligence Infrastructure**
 
-**Sports Intelligence Infrastructure**
+ScoutEdge is being built around a simple principle:
 
-ScoutEdge combines performance data, AI video intelligence, scouting observations,
-readiness signals and longitudinal athlete data into an intelligence layer for
-talent discovery and development.
+> **Data → Intelligence → Decision**
 
-**Core systems**
+The system brings together performance data, video intelligence, scouting observations, readiness signals, and longitudinal athlete history to create structured intelligence for sports decision-making.
 
-`ScoutEdge Live™` · `SE-R™` · `PGI™` · `EdgeCare™` · `Live Resume™` ·
-`Decision Intelligence`
+**Core systems:**
+- **ScoutEdge Live™** — real-time scouting and structured observation
+- **SE-R™** — athlete performance intelligence
+- **PGI™** — growth and potential intelligence
+- **EdgeCare™** — readiness and continuity intelligence
+- **Live Resume™** — verified longitudinal athlete identity
+- **Decision Intelligence** — explainable recommendations for evaluation, development, recruitment, and opportunity matching
 
-→ https://scoutedge.in/
+👉 **[Explore ScoutEdge](https://github.com/Satyendrajnv/ScoutEdge)**
+
+---
+
+## Technical Focus
+
+```text
+Artificial Intelligence  •  Machine Learning  •  Computer Vision  •  Natural Language Processing
+Predictive Analytics     •  Performance Analytics  •  Explainable AI  •  Decision Intelligence
+Full-Stack Engineering
+```
+
+I am particularly interested in building systems that move beyond prediction and analytics toward actionable decision intelligence.
 
 ---
 
 ## Selected Work
 
-### AI / Machine Learning
-Machine learning systems, predictive models and intelligent workflows.
+### 🏏 [Cricket Analytics](https://github.com/Satyendrajnv/cricket-analytics-dashboard)
+A ball-by-ball cricket analytics pipeline exploring player performance, phase-based analysis, batter-bowler matchups, and calibrated predictive win probability modelling.
 
-### Computer Vision
-Experiments and applications involving visual understanding, movement and video intelligence.
+### 🧠 [Conversational Emotion Recognition](https://github.com/Satyendrajnv/Emotion-Recognition-in-Conversation-Advanced)
+An experimental NLP study investigating whether conversational context improves multi-class emotion classification using the MELD dataset and Transformer models.
 
-### Data Science
-Data analysis, predictive modelling, experimentation and decision-support systems.
+### 🏃 [Full-Stack Application Engineering](https://github.com/Satyendrajnv/Fit-Tracker)
+A Django REST Framework + React 18 single-page application demonstrating API design, relational data modelling, activity tracking, team management, and interactive dashboards.
 
-### Software Engineering
-Full-stack applications, APIs, databases and production-oriented systems.
+### 🌱 [Regression & Model Evaluation](https://github.com/Satyendrajnv/co2-emission-prediction)
+A reproducible small-sample regression study comparing feature engineering and regularized regression modelling approaches for vehicle CO₂ emissions.
 
-### Hackathons & Innovation
-Selected prototypes and technical experiments built around real-world problems.
-
----
-
-## Recognition
-
-🏆 **GSEA Bangalore — Winner**
-
-🏆 **KPIT Sparkle 2026 — Gold Award**
-
-🏆 **PMI Global — Top Innovator Award**
-
-🏆 **Best Young Entrepreneur Award**
-
-🚀 **Startup Singam — National Recognition**
-
-🎓 **IIT Madras — BS in Data Science & Applications**
+### ⚡ [SIH 2026](https://github.com/Satyendrajnv/Syntra)
+Currently working with an IIT Madras student team on Smart India Hackathon 2026.
 
 ---
 
-## Selected Features
+## Background
 
-**Microsoft South Asia**  
-Micro-degree, macro impact: How AI is transforming skilling in India
+I come from a competitive cricket background, and that experience strongly influenced the problem I chose to work on.
 
-**IIT Madras BS in Data Science Programme**  
-Founder journey and ScoutEdge feature
+The gap between talent and opportunity is often not a lack of ability — it is a lack of visibility, evidence, and structured decision-making. That became the foundation for ScoutEdge.
 
-**Analytics India Magazine**  
-ScoutEdge and AI-powered sports technology
+Alongside building the company, I am pursuing the **BS in Data Science and Applications at IIT Madras**, developing deeper foundations in statistics, programming, machine learning, and data science.
 
 ---
 
-## Current Focus
+## Engineering Philosophy
 
-Building systems where:
+I care about:
+- **Evidence over assumptions**
+- **Measurable outcomes over vanity metrics**
+- **Explainability over black-box decisions**
+- **Systems over isolated features**
+- **Reproducibility over impressive-looking demos**
+- **Human expertise augmented by machine intelligence**
 
-**Data → Intelligence → Decision**
+---
 
-and exploring how AI can move beyond prediction toward explainable,
-human-centered decision support.
+## Currently
+
+- 🔭 **Building ScoutEdge**
+- 🧠 **Exploring AI, Computer Vision, ML & Decision Intelligence**
+- 🏏 **Connecting cricket experience with data science**
+- 🎓 **Studying Data Science at IIT Madras**
+- ⚡ **Building and experimenting with real-world systems**
 
 ---
 
 ## Connect
 
-[LinkedIn](https://www.linkedin.com/in/satyendra-scoutedge/) ·
-[ScoutEdge](https://scoutedge.in/)
+- 🌐 **Website**: [scoutedge.in](https://scoutedge.in/)
+- 💼 **LinkedIn**: [linkedin.com/in/satyendra-scoutedge](https://www.linkedin.com/in/satyendra-scoutedge/)
+- 💻 **GitHub**: [github.com/Satyendrajnv](https://github.com/Satyendrajnv)
