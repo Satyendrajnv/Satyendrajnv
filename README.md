@@ -2,28 +2,38 @@
 
 ### Founder · Builder · AI/ML · Sports Intelligence
 
-I build technology at the intersection of **AI, data, software and real-world systems**.
+I build AI, data and software systems that turn real-world problems into measurable decisions.
 
-Currently building **ScoutEdge**, an AI-powered Sports Intelligence platform focused on making athlete discovery, evaluation and development more objective, explainable and scalable.
+Currently building **ScoutEdge** — Sports Intelligence Infrastructure designed to make athlete discovery, evaluation, development and recruitment more objective, explainable and scalable.
 
-I’m particularly interested in:
+---
+
+## What I Work On
 
 - Artificial Intelligence & Machine Learning
 - Computer Vision
-- Data & Decision Intelligence
+- Data Science & Predictive Analytics
+- Decision Intelligence
 - AI Agents & Intelligent Systems
 - Product Engineering
 - Sports Technology
 
 ---
 
-## What I'm Building
+## Building
 
 ### ScoutEdge
 
-**AI-powered Sports Intelligence Infrastructure**
+**Sports Intelligence Infrastructure**
 
-Building systems that transform fragmented performance data, video, scouting observations and athlete history into structured intelligence for better sports decisions.
+ScoutEdge combines performance data, AI video intelligence, scouting observations,
+readiness signals and longitudinal athlete data into an intelligence layer for
+talent discovery and development.
+
+**Core systems**
+
+`ScoutEdge Live™` · `SE-R™` · `PGI™` · `EdgeCare™` · `Live Resume™` ·
+`Decision Intelligence`
 
 → https://scoutedge.in/
 
@@ -32,41 +42,59 @@ Building systems that transform fragmented performance data, video, scouting obs
 ## Selected Work
 
 ### AI / Machine Learning
-Projects involving machine learning, intelligent workflows, prediction and data-driven systems.
+Machine learning systems, predictive models and intelligent workflows.
 
 ### Computer Vision
-Experiments and applications involving visual understanding, human movement and video intelligence.
+Experiments and applications involving visual understanding, movement and video intelligence.
 
 ### Data Science
-Predictive modelling, analytics, experimentation and decision-support systems.
+Data analysis, predictive modelling, experimentation and decision-support systems.
+
+### Software Engineering
+Full-stack applications, APIs, databases and production-oriented systems.
 
 ### Hackathons & Innovation
-Selected prototypes, competition projects and technical experiments.
+Selected prototypes and technical experiments built around real-world problems.
 
 ---
 
 ## Recognition
 
-🏆 **Gold Award — KPIT Sparkle 2026**  
-ScoutEdge — AI-Powered Global Sports Intelligence Ecosystem
+🏆 **GSEA Bangalore — Winner**
 
-🏆 **Global Student Entrepreneur Awards (GSEA)**
+🏆 **KPIT Sparkle 2026 — Gold Award**
 
-🚀 **Startup Singam — Season 2**
+🏆 **PMI Global — Top Innovator Award**
+
+🏆 **Best Young Entrepreneur Award**
+
+🚀 **Startup Singam — National Recognition**
 
 🎓 **IIT Madras — BS in Data Science & Applications**
 
 ---
 
-## Featured
+## Selected Features
 
-**ScoutEdge**
-AI-powered Sports Intelligence  
-https://scoutedge.in/
+**Microsoft South Asia**  
+Micro-degree, macro impact: How AI is transforming skilling in India
 
-**Microsoft South Asia**
-Micro-degree, macro impact: How AI is transforming skilling in India  
-https://news.microsoft.com/source/asia/features/micro-degree-macro-impact-how-ai-is-transforming-skilling-in-india/
+**IIT Madras BS in Data Science Programme**  
+Founder journey and ScoutEdge feature
+
+**Analytics India Magazine**  
+ScoutEdge and AI-powered sports technology
+
+---
+
+## Current Focus
+
+Building systems where:
+
+**Data → Intelligence → Decision**
+
+and exploring how AI can move beyond prediction toward explainable,
+human-centered decision support.
 
 ---
 
