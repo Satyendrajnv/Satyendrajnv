@@ -1,100 +1,284 @@
 # Satyendra Kumar
 
-### Founder · Builder · Cricketer · Data Scientist
+## Founder · Builder · Cricketer · Data Scientist
 
-I build at the intersection of **sports, artificial intelligence, and data-driven decision systems**.
+I build **AI-powered intelligence and decision systems** at the intersection of sports, data, and real-world operations.
 
-I'm the Founder & CEO of **ScoutEdge**, where I'm working on Sports Intelligence Infrastructure to make athlete discovery, evaluation, development, and recruitment more objective, explainable, and scalable.
+I'm the Founder & CEO of **ScoutEdge**, where I'm building sports intelligence infrastructure to make athlete discovery, evaluation, development, recruitment, and opportunity matching more **objective, explainable, and scalable**.
+
+My work sits at the intersection of:
+
+**Artificial Intelligence · Machine Learning · Computer Vision · Data Science · Decision Intelligence · Product Engineering**
 
 ---
 
-## What I'm Building
+## ScoutEdge
 
-### ScoutEdge — **Sports Intelligence Infrastructure**
-
-ScoutEdge is being built around a simple principle:
+## Sports Intelligence Infrastructure
 
 > **Data → Intelligence → Decision**
 
-The system brings together performance data, video intelligence, scouting observations, readiness signals, and longitudinal athlete history to create structured intelligence for sports decision-making.
+ScoutEdge is being built as an intelligence layer for modern sports.
 
-**Core systems:**
-- **ScoutEdge Live™** — real-time scouting and structured observation
-- **SE-R™** — athlete performance intelligence
-- **PGI™** — growth and potential intelligence
-- **EdgeCare™** — readiness and continuity intelligence
-- **Live Resume™** — verified longitudinal athlete identity
-- **Decision Intelligence** — explainable recommendations for evaluation, development, recruitment, and opportunity matching
+The platform brings together performance data, video intelligence, scouting observations, athlete history, readiness signals, and contextual information to create structured intelligence for sports organizations and decision-makers.
 
-👉 **[Explore ScoutEdge](https://github.com/Satyendrajnv/ScoutEdge)**
+### Core Systems
+
+| System | Purpose |
+|---|---|
+| **ScoutEdge Live™** | Real-time scouting and structured observation |
+| **SE-R™** | Athlete performance intelligence |
+| **PGI™** | Potential & growth intelligence |
+| **EdgeCare™** | Readiness, continuity & athlete care intelligence |
+| **Live Resume™** | Longitudinal, evidence-backed athlete identity |
+| **Decision Intelligence** | Explainable recommendations for evaluation, development, recruitment & opportunity matching |
+
+The long-term objective is to build infrastructure that helps sports organizations move from fragmented observations and disconnected data toward **evidence-backed decisions**.
+
+→ **[Explore ScoutEdge](https://github.com/Satyendrajnv/ScoutEdge)**
 
 ---
 
-## Technical Focus
+## What I Build
+
+I am particularly interested in systems that move beyond prediction.
 
 ```text
-Artificial Intelligence  •  Machine Learning  •  Computer Vision  •  Natural Language Processing
-Predictive Analytics     •  Performance Analytics  •  Explainable AI  •  Decision Intelligence
-Full-Stack Engineering
-```
+Raw Data
+   ↓
+Structured Signals
+   ↓
+Intelligence
+   ↓
+Context
+   ↓
+Decision
+   ↓
+Outcome
+   ↓
+Learning
+````
 
-I am particularly interested in building systems that move beyond prediction and analytics toward actionable decision intelligence.
+My focus is on turning complex, noisy, real-world data into systems that people can actually use to make better decisions.
+
+### Areas of Focus
+
+* Artificial Intelligence
+* Machine Learning
+* Computer Vision
+* Natural Language Processing
+* Predictive Analytics
+* Sports Analytics
+* Performance Intelligence
+* Explainable AI
+* Decision Intelligence
+* Full-Stack Product Engineering
+* Cloud-Native AI Systems
 
 ---
 
-## Selected Work
+## Selected Engineering Work
 
 ### 🏏 [Cricket Analytics](https://github.com/Satyendrajnv/cricket-analytics-dashboard)
-A ball-by-ball cricket analytics pipeline exploring player performance, phase-based analysis, batter-bowler matchups, and calibrated predictive win probability modelling.
 
-### 🧠 [Conversational Emotion Recognition](https://github.com/Satyendrajnv/Emotion-Recognition-in-Conversation-Advanced)
-An experimental NLP study investigating whether conversational context improves multi-class emotion classification using the MELD dataset and Transformer models.
+Ball-by-ball cricket analytics exploring player performance, phase-based analysis, batter-bowler matchups, and calibrated predictive win-probability modelling.
 
-### 🏃 [Full-Stack Application Engineering](https://github.com/Satyendrajnv/Fit-Tracker)
-A Django REST Framework + React 18 single-page application demonstrating API design, relational data modelling, activity tracking, team management, and interactive dashboards.
-
-### 🌱 [Regression & Model Evaluation](https://github.com/Satyendrajnv/co2-emission-prediction)
-A reproducible small-sample regression study comparing feature engineering and regularized regression modelling approaches for vehicle CO₂ emissions.
-
-### ⚡ [SIH 2026](https://github.com/Satyendrajnv/Syntra)
-Currently working with an IIT Madras student team on Smart India Hackathon 2026.
+Built around the idea that sports data should become **decision-support intelligence**, not just statistics.
 
 ---
 
-## Background
+### 🧠 [Emotion Recognition in Conversation](https://github.com/Satyendrajnv/Emotion-Recognition-in-Conversation-Advanced)
 
-I come from a competitive cricket background, and that experience strongly influenced the problem I chose to work on.
+An NLP research project investigating whether conversational context improves multi-class emotion recognition using the MELD dataset and Transformer-based models.
 
-The gap between talent and opportunity is often not a lack of ability — it is a lack of visibility, evidence, and structured decision-making. That became the foundation for ScoutEdge.
+Explores the relationship between **language, context, and sequential reasoning**.
 
-Alongside building the company, I am pursuing the **BS in Data Science and Applications at IIT Madras**, developing deeper foundations in statistics, programming, machine learning, and data science.
+---
+
+### 🏃 [Fit Tracker](https://github.com/Satyendrajnv/Fit-Tracker)
+
+Full-stack application built with Django REST Framework and React 18.
+
+Demonstrates:
+
+* REST API architecture
+* Relational data modelling
+* Authentication
+* Activity tracking
+* Team management
+* Interactive dashboards
+* Frontend/backend integration
+
+---
+
+### 🌱 [CO₂ Emission Prediction](https://github.com/Satyendrajnv/co2-emission-prediction)
+
+Reproducible regression study exploring feature engineering and regularized regression approaches for vehicle CO₂ emissions prediction.
+
+Focused on **model evaluation, generalization, and interpretable experimentation**.
+
+---
+
+### ⚡ [Syntra — SIH 2026](https://github.com/Satyendrajnv/Syntra)
+
+Working with an IIT Madras student team on **Smart India Hackathon 2026**.
+
+---
+
+### 💡 [Fundable AI](https://github.com/Satyendrajnv/fundable-ai)
+
+A cloud-native AI Pitch Intelligence Platform built for **Code Kitchen Season 01**, presented by Google Cloud.
+
+The system transforms raw startup information and supporting evidence into structured investor-ready presentations using:
+
+* Google Cloud
+* Cloud Run
+* Firestore
+* Cloud Storage
+* Gemini
+* Structured AI extraction
+* Evidence-aware generation
+* Automated evaluation
+* Targeted regeneration
+* PDF presentation generation
+
+The project explores how LLM systems can move from simple generation toward **structured intelligence, evaluation, and decision-oriented output**.
 
 ---
 
 ## Engineering Philosophy
 
-I care about:
-- **Evidence over assumptions**
-- **Measurable outcomes over vanity metrics**
-- **Explainability over black-box decisions**
-- **Systems over isolated features**
-- **Reproducibility over impressive-looking demos**
-- **Human expertise augmented by machine intelligence**
+I care about building systems that survive contact with the real world.
+
+### Evidence over assumptions
+
+Systems should distinguish between facts, observations, predictions, and generated conclusions.
+
+### Explainability over black boxes
+
+A useful intelligence system should be able to explain **why** it produced a recommendation.
+
+### Systems over isolated features
+
+The goal isn't to build another feature.
+
+It's to create infrastructure where multiple signals become useful together.
+
+### Reproducibility over impressive demos
+
+A system should be testable, observable, deployable, and understandable.
+
+### Human expertise + machine intelligence
+
+AI should amplify domain expertise rather than pretend that expertise is unnecessary.
 
 ---
 
-## Currently
+## From Cricket to AI
 
-- 🔭 **Building ScoutEdge**
-- 🧠 **Exploring AI, Computer Vision, ML & Decision Intelligence**
-- 🏏 **Connecting cricket experience with data science**
-- 🎓 **Studying Data Science at IIT Madras**
-- ⚡ **Building and experimenting with real-world systems**
+I come from a competitive cricket background.
+
+Being on the field taught me something that eventually became central to the problems I work on:
+
+> **Talent is often not the problem. Visibility and decision quality are.**
+
+An athlete can have ability without having the right exposure.
+
+A scout can have experience without having structured evidence.
+
+A team can have enormous amounts of data without having useful intelligence.
+
+That gap between **information and opportunity** became the foundation for ScoutEdge.
+
+Today, I combine my experience in cricket with data science, AI, and product engineering to build systems around that problem.
+
+---
+
+## Education
+
+### 🎓 IIT Madras
+
+**BS in Data Science and Applications**
+
+Building deeper foundations across:
+
+* Statistics
+* Mathematics
+* Programming
+* Data Structures
+* Machine Learning
+* Data Science
+* Artificial Intelligence
+
+---
+
+## Currently Building
+
+### 🔭 ScoutEdge
+
+Building the next generation of **Sports Intelligence Infrastructure**.
+
+### 🧠 AI Systems
+
+Exploring intelligent systems that combine:
+
+**LLMs + structured data + retrieval + computer vision + domain knowledge + decision logic**
+
+### 🏏 Sports Intelligence
+
+Connecting first-hand cricket experience with modern data and AI systems.
+
+### ⚡ Product Engineering
+
+Turning research ideas into deployable products rather than isolated experiments.
+
+---
+
+## The Bigger Thesis
+
+I believe the next generation of software will not simply answer questions.
+
+It will help organizations:
+
+```text
+Observe
+   ↓
+Understand
+   ↓
+Evaluate
+   ↓
+Decide
+   ↓
+Act
+   ↓
+Learn
+```
+
+That's the category of systems I want to build.
+
+**Intelligence infrastructure for real-world decisions.**
 
 ---
 
 ## Connect
 
-- 🌐 **Website**: [scoutedge.in](https://scoutedge.in/)
-- 💼 **LinkedIn**: [linkedin.com/in/satyendra-scoutedge](https://www.linkedin.com/in/satyendra-scoutedge/)
-- 💻 **GitHub**: [github.com/Satyendrajnv](https://github.com/Satyendrajnv)
+🌐 **ScoutEdge**
+[https://scoutedge.in/](https://scoutedge.in/)
+
+💼 **LinkedIn**
+[https://www.linkedin.com/in/satyendra-scoutedge/](https://www.linkedin.com/in/satyendra-scoutedge/)
+
+💻 **GitHub**
+[https://github.com/Satyendrajnv](https://github.com/Satyendrajnv)
+
+---
+
+### Building at the intersection of
+
+**Sports × AI × Data × Decision Intelligence**
+
+> Build systems.
+> Create evidence.
+> Make better decisions.
+
+```
